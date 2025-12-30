@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff89c6">
+  <title>Christmas Gift 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Snow -->
+<div class="snow"></div>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<div class="app">
+
+  <!-- Login Page -->
+  <div class="card login" id="page1">
+    <div class="year-box">2026</div>
+    <div class="tree-emoji">🎄</div>
+    <h1 class="title">Christmas</h1>
+
+    <input type="password" id="password" placeholder="😊 تاريخ ميلادك يا رحومه">
+    <button onclick="goNext()">ادخل الباسورد </button>
+
+    <div class="icons">🎅 💖 🎁 💔 🎄</div>
+  </div>
+
+  <!-- Message Page -->
+  <div class="card hidden" id="page2">
+    <h2>🎁 هدية مختلفة… رغم البعد</h2>
+    <p>
+أنا عارف إننا داخلين سنة جديدة مش مع بعض،  
+وعارف قد إيه الوجع ده تقيل علينا إحنا الاتنين،  
+مش سهل إن حد كان جزء من يومك يبقى فجأة بعيد،  
+ولا سهل إن الذكريات تفضل عايشة وإحنا غصب عننا نمشي لوحدنا.  
+
+يمكن البعد فرض نفسه علينا،  
+ويمكن الظروف كانت أقوى مننا،  
+بس في حاجات ما بتخلصش مع الوقت،  
+ولا بتتنسى مهما حاولنا نعدّيها.  
+
+في لحظات كتير بتيجي عليا  
+وأفتكرك من غير سبب،  
+كلمة، مكان، موقف صغير  
+يفكرني قد إيه كنتي قريبة من قلبي.  
+
+يمكن إحنا دلوقتي مش مع بعض،  
+بس ده ما يمنعش إن ليكي مكان  
+عمره ما اتغير،  
+ولا هيعرف يتغير بسهولة.  
+
+كل سنة وانتي طيبة،  
+كل سنة وانتي إنسانة جميلة من جواكي،  
+وربنا يجعل الأيام الجاية أهدى عليكي،  
+وأخف من اللي فات،  
+حتى لو كل واحد فينا بيكمل الطريق لوحده 🤍
+</p>
+
+    <button onclick="goNext2()">لسه فيه تاني 😔</button>
+  </div>
+
+<!-- Special Sad Message Page -->
+<div class="card special-bg hidden" id="page3">
+  <h1 class="name">Happy birthday ya Rahma❤</h1>
+
+  <p class="final-message">
+النهارده كملتي 21 سنة،  
+وأول حاجة تيجي في بالي  
+إننا كنا دايما بنستنى اليوم ده سوا،  
+نخطط له،  
+ونختار الصور،  
+ونضحك على التفاصيل الصغيرة  
+كأنها أهم حاجة في الدنيا.  
+
+بس السنة دي مختلفة،  
+مش علشان العمر كبر،  
+ولا علشان الرقم اتغير،  
+لكن علشان دي أول مرة  
+يعدي عيد ميلادك  
+وإحنا مش سوا.  
+
+إحنا سايبين بعض بقالنا شهر ونص،  
+مدة صغيرة على الناس،  
+بس مش خفيفه   
+على الإحساس.  
+
+لسه الذكريات قريبة،  
+ولسه كل حاجة كأنها كانت امبارح،  
+بس الواقع سبقنا  
+وخدنا في اتجاهين  
+ما كناش متخيلينهم.  
+
+النهارده عيد ميلادك وانا مش جنبك!!! 
+مش بشاركك اللحظة  
+ولا حتى قادر أقولك اللي كنت بقوله قبل كده  
+من غير ما أحس إن في مسافة.  
+
+يمكن اليوم يعدي عليكي  
+وتبقي مبسوطة،  
+وده اللي أتمناه بجد،  
+بس بالنسبة لي  
+هيفضل اليوم ده  
+فاكرني إن في حاجات  
+كانت بينا  
+وانتهت بدري قوي 💔
+</p>
+
+
+
+  <!-- الصورة بالأنيميشن -->
+  <div class="memory-box">
+    <img src="bac.jpg" alt="memory">
+  </div>
+
+  <button class="finish-btn" onclick="finish()">إنهاء</button>
+</div>
+
+</div>
+
+<!-- Final Screen -->
+<div class="overlay hidden" id="finalScreen">
+  <div class="finalBox">
+    <div class="heart">💔</div>
+    <div class="date">16 / 7 / 2023</div>
+    <div class="countdown" id="countdown">6</div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
